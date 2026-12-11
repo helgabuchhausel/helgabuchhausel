@@ -58,120 +58,128 @@ Explore my open-source projects, healthcare pipelines, data science tools, games
   <tr>
     <td width="50%" valign="top">
       <strong>GTFS Rail</strong> · <a href="https://gtfs-rail.netlify.app/">Try it live</a> · <a href="https://github.com/helgabuchhausel/gtfs-rail">View source code</a><br><br>
-      Interactive, zero-dependency HTML5 Canvas visualizer for European passenger rail timetables across Belgium, France, the Netherlands, Germany, and Luxembourg, built from official static GTFS open data with a pure Python 3 standard-library pipeline.<br><br>
+      An interactive map of passenger train timetables in Belgium, France, the Netherlands, Germany and Luxembourg, built from official public data.<br><br>
       <code>HTML5 Canvas</code> · <code>Python 3</code> · <code>GTFS</code> · <code>Open Data</code>
     </td>
     <td width="50%" valign="top">
-      <strong>HL7 v2.x Inspector engine</strong><br><br>
-      A 100% client-side, zero-PHI browser workbench for healthcare integration engineers and interface analysts working with HL7 v2.x streams (Rhapsody, Mirth Connect, Cloverleaf) and FHIR R4 mapping validation.
+      <strong>From Weight to Worth</strong> · <a href="https://singular-beignet-ced770.netlify.app/">Try it live</a> · <a href="https://github.com/helgabuchhausel/from-weight-to-worth">View source code</a><br><br>
+      An interactive guide to where the names of world currencies come from, and how money grew out of weighing metal.<br><br>
+      <code>Data Visualization</code> · <code>Interactive</code> · <code>Multilingual</code>
     </td>
   </tr>
   <tr>
+    <td width="50%" valign="top">
+      <strong>HL7 v2.x Inspector engine</strong><br><br>
+      A tool that helps healthcare IT staff read and check medical messages, without patient data ever leaving the computer.
+    </td>
     <td width="50%" valign="top">
       <strong>Mirth Connect Healthcare Integration</strong> <br><br>
-      High-volume clinical data integration and HL7/XML message transformations.<br><br>
+      Moves patient information between computer systems in hospitals, laboratories and other healthcare settings, quickly and in large amounts.<br><br>
       <code>Mirth Connect</code> · <code>HL7</code> · <code>JavaScript</code> · <code>SQL</code>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <strong>Advent of Code Solutions</strong> · <a href="https://adventofcodesolutions.netlify.app/">Try it live</a> · <a href="https://github.com/helgabuchhausel/advent-of-code">View source code</a><br><br>
-      Annual algorithmic challenges and competitive puzzle solving implementations.<br><br>
+      Solutions to yearly programming puzzles.<br><br>
       <code>Python</code> · <code>TypeScript</code> · <code>C#</code> · <code>JavaScript</code> · <code>Data Structures</code>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <strong>B-Move Android App</strong><br><br>
-      Expatriate support mobile application with interactive UI and local storage.<br><br>
+      A mobile app that helps people who have moved abroad settle in.<br><br>
       <code>Java</code> · <code>Android SDK</code> · <code>UI/UX</code>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <strong>Coderbyte Practice Suite</strong> · <a href="https://adventofcodesolutions.netlify.app/">Try it live</a> · <a href="https://github.com/helgabuchhausel/coderbyte.git">View source code</a><br><br>
-      Algorithmic code challenge solutions and data structure practice benchmarks.<br><br>
+      Solutions to coding challenges, used to practice problem solving.<br><br>
       <code>JavaScript</code> · <code>Python</code> · <code>Algorithms</code>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <strong>FreeCodeCamp Portfolio</strong> · <a href="https://freecodecampsolutions.netlify.app/">Try it live</a> · <a href="https://github.com/helgabuchhausel/freecodecamp.git">View source code</a><br><br>
-      Comprehensive full-stack web development exercises and algorithms.<br><br>
+      Hands-on web development exercises, from basic web pages to complete projects.<br><br>
       <code>HTML5</code> · <code>CSS3</code> · <code>JavaScript</code>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/helgabuchhausel/data-science-projects">Kaggle Machine Learning</a></strong><br><br>
-      Collection of Jupyter Notebooks derived from various Kaggle datasets for practicing data manipulation, visualization, and linear regression.<br><br>
+      Practice projects that analyze real data sets and make predictions from them.<br><br>
       <code>Python</code> · <code>Kaggle</code> · <code>Jupyter</code>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <strong>3D Game with Unity</strong><br><br>
-      Interactive 3D environment exploration and gameplay engine built in Unity.<br><br>
+      A 3D game where you explore a world and play.<br><br>
       <code>C#</code> · <code>Unity 3D</code> · <code>Graphics</code>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <strong>Animal Fun Facts App</strong><br><br>
-      Interactive educational web application highlighting fun facts about wildlife.<br><br>
+      A simple, interactive website with fun facts about animals.<br><br>
       <code>JavaScript</code> · <code>HTML/CSS</code> · <code>DOM</code>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <strong>2D Platformer Game</strong><br><br>
-      Classic 2D platformer game mechanics and physics implementation in Unity.<br><br>
+      A classic side-scrolling game where you jump and run through levels.<br><br>
       <code>C#</code> · <code>Unity</code> · <code>2D Physics</code>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <strong>Speech Trainer Application</strong><br><br>
-      Interactive public speaking tool that generates prompt topics and challenges you to deliver timed spontaneous speeches.<br><br>
+      A tool that gives you a random topic and a timer, so you can practice speaking on the spot.<br><br>
       <code>Python</code> · <code>Audio Processing</code> · <code>Speech</code> · <code>Timer</code>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <strong>VR Game Application</strong><br><br>
-      Immersive virtual reality game featuring 3D physics and spatial interaction.<br><br>
+      A virtual reality game you play by moving around in a 3D world.<br><br>
       <code>Unity</code> · <code>C#</code> · <code>OpenXR</code>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/helgabuchhausel/DevOps">DevOps CI/CD Pipelines</a></strong><br><br>
-      Containerized deployment channels and automated logging/monitoring stacks.<br><br>
+      Automated tools that deliver and monitor software reliably, so updates reach users safely.<br><br>
       <code>Docker</code> · <code>Ansible</code> · <code>Jenkins</code> · <code>ELK</code>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <strong>Power BI &amp; Power Automate Portfolio</strong><br><br>
-      Enterprise process automation flows and interactive reporting dashboards.<br><br>
+      Automated workflows and interactive dashboards that turn business data into clear reports.<br><br>
       <code>Power BI</code> · <code>Power Automate</code> · <code>M</code>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <strong>RESTful API with Entity Framework</strong><br><br>
-      Robust REST service with Object-Relational Mapping and SQL Server storage.<br><br>
+      A service that stores and serves data, so other apps can use it.<br><br>
       <code>C#</code> · <code>.NET</code> · <code>EF Core</code> · <code>REST API</code>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <strong>Legacy PHP to Modern Migration</strong><br><br>
-      Modernization of legacy procedural PHP codebases into modular OOP architectures.<br><br>
+      Updating older website code so it is easier to maintain and extend.<br><br>
       <code>PHP 5/8</code> · <code>OOP</code> · <code>Refactoring</code>
-    </td>
-    <td width="50%" valign="top">
-      <strong>SQL Database Optimization Portfolio</strong><br><br>
-      Relational schema designs, complex queries, execution plan tuning, and ETL.<br><br>
-      <code>PostgreSQL</code> · <code>MySQL</code> · <code>SQL Optimization</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong>CSS Battle Challenges</strong> · <a href="https://cssbattle-hb.netlify.app/">Try it live</a> · <a href="https://github.com/helgabuchhausel/css_battle">View source code</a><br><br>
-      Replicate target images using CSS and HTML code optimization.<br><br>
-      <code>CSS3</code> · <code>HTML5</code> · <code>UI Design</code>
+      <strong>SQL Database Optimization Portfolio</strong><br><br>
+      Organizing databases so they store data clearly and run faster.<br><br>
+      <code>PostgreSQL</code> · <code>MySQL</code> · <code>SQL Optimization</code>
     </td>
     <td width="50%" valign="top">
+      <strong>CSS Battle Challenges</strong> · <a href="https://cssbattle-hb.netlify.app/">Try it live</a> · <a href="https://github.com/helgabuchhausel/css_battle">View source code</a><br><br>
+      A challenge: recreate a picture using only code, as closely as possible.<br><br>
+      <code>CSS3</code> · <code>HTML5</code> · <code>UI Design</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <strong><a href="https://github.com/helgabuchhausel/RPi-project">RPi Pong Game (MQTT &amp; Tkinter)</a></strong></sub><br><br>
-      Simplistic implementation of the classic pong game as a Raspberry Pi project built with Tkinter and MQTT.<br><br>
+      A simple pong game that runs on a small Raspberry Pi computer.<br><br>
       <code>Raspberry Pi</code> · <code>Python</code> · <code>MQTT</code> · <code>Tkinter</code>
     </td>
+    <td width="50%" valign="top"></td>
   </tr>
 </table>
